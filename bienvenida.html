@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="refresh" content="3;url=escaneo.html">
+    <title>DigiFast - Cargando Módulo</title>
+    <style>
+        body {
+            margin: 0; padding: 0; font-family: 'Segoe UI', sans-serif;
+            background-color: #1a41a8; display: flex; justify-content: center;
+            align-items: center; height: 100vh; color: white; text-align: center;
+        }
+        .logo-circle {
+            width: 80px; height: 80px; background: white; border-radius: 50%;
+            margin: 0 auto 24px auto; display: flex; align-items: center; justify-content: center;
+            font-weight: bold; color: #1a41a8; font-size: 24px;
+        }
+        h1 { font-size: 42px; margin: 0 0 10px 0; letter-spacing: 1px; }
+        p { font-size: 18px; opacity: 0.7; margin: 0 0 40px 0; }
+        
+        /* Contenedor gris de fondo para la barra de carga */
+        .loader-container { 
+            width: 180px; 
+            height: 4px; 
+            background: rgba(255, 255, 255, 0.2); 
+            margin: 0 auto 20px auto; 
+            border-radius: 2px;
+            overflow: hidden;
+        }
+        
+        /* Barra de progreso verde animada */
+        .loader-bar { 
+            width: 0%; 
+            height: 100%; 
+            background: #00ff88; 
+            /* Hace que crezca linealmente hasta el 100% en exactamente 3 segundos */
+            animation: cargaProgreso 3s linear forwards; 
+        }
+        
+        /* Definición de la animación de crecimiento */
+        @keyframes cargaProgreso {
+            from { width: 0%; }
+            to { width: 100%; }
+        }
+        
+        .sub { font-size: 12px; letter-spacing: 2px; opacity: 0.5; text-transform: uppercase; }
+    </style>
+</head>
+<body>
+    <div>
+        <div class="logo-circle">M</div>
+        <h1>DigiFast</h1>
+        <p>Módulo de Digitalización Masiva</p>
+        
+        <div class="loader-container">
+            <div class="loader-bar"></div>
+        </div>
+        
+        <div class="sub">Operatividad • Eficiencia • Precisión</div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Gestión de Lotes por Digitalizar</title>
+    <style>
+        body { margin: 0; font-family: 'Segoe UI', sans-serif; background: #f0f4f8; display: flex; height: 100vh; }
+        .sidebar { width: 240px; background: #1a41a8; color: white; display: flex; flex-direction: column; justify-content: space-between; padding: 20px 0; }
+        .brand { font-size: 20px; font-weight: bold; padding: 0 20px 20px 20px; border-bottom: 1px solid rgba(255,255,255,0.1); }
+        .menu { flex-grow: 1; margin-top: 20px; }
+        .menu a { display: block; padding: 12px 20px; color: rgba(255,255,255,0.7); text-decoration: none; margin-bottom: 5px; font-size: 14px; }
+        .menu a.active { background: rgba(255,255,255,0.15); color: white; border-left: 4px solid #00ff88; }
+        .menu a:hover { background: rgba(255,255,255,0.1); color: white; }
+        .btn-logout { display: block; padding: 12px 20px; color: #ff6b6b; text-decoration: none; font-size: 14px; border-top: 1px solid rgba(255,255,255,0.1); }
+        .main-content { flex-grow: 1; padding: 30px; }
+        h2 { margin: 0 0 30px 0; color: #1e293b; }
+        .grid-lotes { display: flex; gap: 20px; flex-wrap: wrap; }
+        .card-lote { background: white; border-radius: 12px; padding: 20px; width: 260px; box-shadow: 0 4px 6px rgba(0,0,0,0.05); border: 1px solid #e2e8f0; }
+        .card-lote h3 { margin: 0 0 10px 0; color: #1e293b; font-size: 16px; }
+        .card-lote p { margin: 0 0 20px 0; color: #64748b; font-size: 13px; line-height: 1.4; }
+        .btn-inline { display: inline-block; padding: 8px 16px; border-radius: 6px; font-weight: bold; font-size: 12px; text-decoration: none; text-align: center; }
+        .btn-green { background: #e6f7ed; color: #1f9254; }
+        .btn-gray { background: #f1f5f9; color: #475569; }
+        .card-new { background: rgba(255,255,255,0.4); border: 2px dashed #cbd5e1; display: flex; flex-direction: column; justify-content: center; align-items: center; cursor: pointer; color: #64748b; }
+    </style>
+</head>
+<body>
+    <div class="sidebar">
+        <div>
+            <div class="brand">DigiFast</div>
+            <div class="menu">
+                <a href="escaneo.html">📷 Escanear</a>
+                <a href="lotes.html" class="active">📋 Lotes Pendientes</a>
+                <a href="desempeno.html">⏱️ Mi Historial</a>
+            </div>
+        </div>
+		<a href="login.html" class="btn-logout" onclick="return confirm('¿Está seguro de que desea salir?');" >🚪 Salir</a>
+    </div>
+    <div class="main-content">
+        <h2>Gestión de Lotes por Digitalizar</h2>
+        <div class="grid-lotes">
+            <div class="card-lote">
+                <div style="font-size: 24px; margin-bottom: 10px;">📂</div>
+                <h3>Lote #04-2024</h3>
+                <p>Actas de Matrimonio (1980-1983).<br><strong>45 actas por procesar</strong></p>
+                <a href="escaneo.html" class="btn-inline btn-green">CONTINUAR</a>
+            </div>
+            <div class="card-lote">
+                <div style="font-size: 24px; margin-bottom: 10px;">🛡️</div>
+                <h3>Validación QC</h3>
+                <p>Lote #02-2024 enviado a revisión por el administrador (Imagen borrosa).</p>
+                <a href="#" class="btn-inline btn-gray">VER OBSERVACIONES</a>
+            </div>
+            <div class="card-lote card-new">
+                <div style="font-size: 32px;">+</div>
+                <div style="font-size: 13px; font-weight: bold; margin-top: 5px;">Nuevo Lote</div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

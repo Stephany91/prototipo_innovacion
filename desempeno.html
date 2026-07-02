@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Mi Desempeño Diario</title>
+    <style>
+        body { margin: 0; font-family: 'Segoe UI', sans-serif; background: #f0f4f8; display: flex; height: 100vh; }
+        .sidebar { width: 240px; background: #1a41a8; color: white; display: flex; flex-direction: column; justify-content: space-between; padding: 20px 0; }
+        .brand { font-size: 20px; font-weight: bold; padding: 0 20px 20px 20px; border-bottom: 1px solid rgba(255,255,255,0.1); }
+        .menu { flex-grow: 1; margin-top: 20px; }
+        .menu a { display: block; padding: 12px 20px; color: rgba(255,255,255,0.7); text-decoration: none; margin-bottom: 5px; font-size: 14px; }
+        .menu a.active { background: rgba(255,255,255,0.15); color: white; border-left: 4px solid #00ff88; }
+        .menu a:hover { background: rgba(255,255,255,0.1); color: white; }
+        .btn-logout { display: block; padding: 12px 20px; color: #ff6b6b; text-decoration: none; font-size: 14px; border-top: 1px solid rgba(255,255,255,0.1); }
+        .main-content { flex-grow: 1; padding: 30px; }
+        h2 { margin: 0 0 30px 0; color: #1e293b; }
+        .stats-container { background: white; border-radius: 12px; padding: 25px; box-shadow: 0 4px 6px rgba(0,0,0,0.05); display: flex; align-items: center; gap: 30px; margin-bottom: 30px; }
+        .progress-circle { width: 90px; height: 90px; border-radius: 50%; background: conic-gradient(#00bfa5 95%, #e2e8f0 0); display: flex; justify-content: center; align-items: center; position: relative; }
+        .progress-circle::before { content: "285"; position: absolute; width: 74px; height: 74px; background: white; border-radius: 50%; display: flex; flex-direction: column; justify-content: center; align-items: center; font-weight: bold; font-size: 20px; color: #1e293b; }
+        .stats-info { flex-grow: 1; }
+        .stats-info h3 { margin: 0 0 8px 0; color: #1e293b; }
+        .progress-bar-bg { width: 100%; height: 8px; background: #e2e8f0; border-radius: 4px; margin-bottom: 8px; overflow: hidden; }
+        .progress-bar-fill { width: 95%; height: 100%; background: #00bfa5; border-radius: 4px; }
+        .table-panel { background: white; border-radius: 12px; padding: 20px; box-shadow: 0 4px 6px rgba(0,0,0,0.05); }
+        .table-panel h4 { margin: 0 0 15px 0; color: #64748b; }
+        table { width: 100%; border-collapse: collapse; font-size: 14px; }
+        th { text-align: left; padding: 12px; border-bottom: 2px solid #e2e8f0; color: #64748b; }
+        td { padding: 12px; border-bottom: 1px solid #e2e8f0; color: #334155; }
+        .status-badge { background: #e6f7ed; color: #1f9254; padding: 4px 8px; border-radius: 4px; font-weight: bold; font-size: 11px; }
+    </style>
+</head>
+<body>
+    <div class="sidebar">
+        <div>
+            <div class="brand">DigiFast</div>
+            <div class="menu">
+                <a href="escaneo.html">📷 Escanear</a>
+                <a href="lotes.html">📋 Lotes Pendientes</a>
+                <a href="desempeno.html" class="active">⏱️ Mi Historial</a>
+            </div>
+        </div>
+        <a href="login.html" class="btn-logout" onclick="return confirm('¿Está seguro de que desea salir?');" >🚪 Salir</a>
+    </div>
+    <div class="main-content">
+        <h2>Mi Desempeño Diario</h2>
+        <div class="stats-container">
+            <div class="progress-circle"></div>
+            <div class="stats-info">
+                <h3>Meta del Día: 300 Actas</h3>
+                <div class="progress-bar-bg"><div class="progress-bar-fill"></div></div>
+                <span style="font-size:13px; color:#64748b;">95% de la cuota diaria completada</span>
+            </div>
+        </div>
+        <div class="table-panel">
+            <h4>Últimos Documentos Procesados</h4>
+            <table>
+                <thead>
+                    <tr><th>Hora</th><th>Documento</th><th>Nomenclatura</th><th>Estado</th></tr>
+                </thead>
+                <tbody>
+                    <tr><td>12:43 PM</td><td>Acta Nacimiento</td><td>MOT_2024_NAC_090</td><td><span class="status-badge">SUBIDO</span></td></tr>
+                    <tr><td>12:42 PM</td><td>Acta Nacimiento</td><td>MOT_2024_NAC_089</td><td><span class="status-badge">SUBIDO</span></td></tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+</body>
+</html>
